@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial PebblesPaintings site 🍎"
+git branch -M main
+git remote add origin https://github.com/YOURNAME/pebbles-paintings.git
+git push -u origin main
